@@ -1,151 +1,144 @@
-# Mukadimah
+# Prakata
 
-## Benang Naratif: Daripada Peta Sisi Katil kepada Kesedaran Sejarah
+## Benang Cerita: Dari Peta di Tepi Katil ke Kesedaran Sebagai Ahli Sejarah
 
-Mukadimah Frankopan bermula dengan kenangan peribadi, bukan sebagai hiasan lirik, tetapi sebagai hujah autobiografi untuk pendirian sejarah keseluruhan buku:
+Frankopan mula prakata dia dengan kenangan peribadi. Bukan untuk hiasan. Ini hujah autobiografi dia tentang kenapa dia pandang sejarah macam yang dia buat dalam buku ni:
 
-1. Peta Kanak-kanak dan Elemen Bilik Darjah Hilang:
-   > Harta bendanya yang paling berharga semasa kecil ialah peta besar yang dipaku pada dinding di sebelah katilnya. Sebelum tidur, dia akan menghafal nama negara, ibu kota, laut, sungai, gunung, dan padang pasir.
+1. Peta di dinding dan apa yang sekolah tak ajar:
+   > Masa kecil dulu, barang paling berharga dia ialah peta besar yang dipaku di dinding sebelah katil. Sebelum tidur, dia hafal nama negara, ibu negara, laut, sungai, gunung, dan padang pasir.
    >
-   > Pada usia remajanya, dia mula berasa tidak puas hati dengan bilik darjah sekolahnya—kurikulum berkisar semata-mata di sekitar Eropah Barat dan Amerika: penaklukan Rom ke atas Britain, penaklukan Norman pada 1066, Henry VIII dan dinasti Tudor, Perang Revolusi Amerika, Revolusi Perindustrian Victoria, Pertempuran Somme, dan kebangkitan dan kejatuhan Nazi Jerman. manakala kawasan lain yang luas pada peta "tidak disebut sama sekali."
-2. Pencerahan Eric Wolf:
-   > Pada hari lahirnya yang ke-14, ibu bapanya memberinya sebuah buku oleh ahli antropologi Eric Wolf. Wolf membongkar apa yang disebutnya sebagai "sejarah tamadun yang membosankan": Yunani Purba → Rom → Eropah Kristian → Renaissance → Pencerahan → Demokrasi Politik → Revolusi Perindustrian → Amerika, semuanya ditanamkan dengan kebenaran mengejar kehidupan, kebebasan, dan kebahagiaan.
+   > Bila dah remaja, dia mula naik bosan dengan kelas sekolah. Semua cerita berpusat di Eropah Barat dan Amerika saja: Rom tawan Britain, Penaklukan Norman 1066, Henry VIII dan Tudor, Perang Kemerdekaan Amerika, Revolusi Perindustrian zaman Victoria, Pertempuran Somme, naik dan jatuhnya Jerman Nazi. Sementara kawasan luas lain atas peta tu langsung "tak disebut."
+2. Pencerahan daripada Eric Wolf:
+   > Masa hari jadi ke-14, ibu bapanya hadiahkan dia buku karya ahli antropologi Eric Wolf. Wolf bongkar apa yang dia panggil "sejarah tamadun yang membosankan": Yunani Purba → Rom → Eropah Kristian → Renaissance → Pencerahan → demokrasi politik → Revolusi Perindustrian → Amerika. Setiap peringkat dibungkus dengan idea bahawa hidup, kebebasan, dan kebahagiaan ialah kebenaran yang patut dikejar.
    >
-   > Frankopan berkata, dia tiba-tiba menyedari bahawa ini adalah kisah yang selalu diajarkan kepadanya: lagu untuk kejayaan politik Barat, keunggulan budaya, dan kejayaan moral; dan tanggapan yang salah ialah sejarah boleh dilihat dari sudut lain, bukan hanya dari perspektif pemenang moden.
-3. Petakan Pengalaman dengan Pusat Geografi Berbeza:
-   > Beliau kemudiannya mengemukakan soalan berikut:
-   > - Peta kuno Hereford menandakan Baitulmaqdis sebagai pusat dunia;
-   > - Peta oleh ahli geografi Arab telah terbalik, dengan Laut Caspian di tengah;
-   > - Peta Turki abad pertengahan Istanbul mengenal pasti Balasagun (kini di Kyrgyzstan) sebagai pusatnya.
+   > Frankopan sedar yang inilah cerita yang selalu diajar kepada dia: pujian untuk kejayaan politik Barat, keunggulan budaya, dan kemenangan moral. Tapi perangkapnya, sejarah boleh dilihat dari sudut lain. Kita tak semestinya kena pandang masa lalu dari kaca mata pemenang zaman moden.
+3. Pengalaman peta dari pusat dunia yang berbeza:
+   > Ini buatkan dia tanya beberapa soalan:
    >
-   > Pengalaman ini menyemarakkan hasratnya untuk memahami Rusia dan Asia Tengah, Parsi dan Mesopotamia, untuk melihat asal-usul agama Kristian dari perspektif Asia, untuk melihat Perang Salib dari perspektif penduduk Constantinople, Baitulmaqdis, Baghdad, dan Kaherah, dan untuk melihat kedua-dua Perang Dunia dari perspektif Afghanistan dan India dan bukannya Flanders atau Front Timur.
+   > - Peta Hereford kuno letakkan Baitulmaqdis di tengah dunia.
+   > - Ahli geografi Arab lukis peta terbalik, dengan Laut Caspian di tengah.
+   > - Peta Turki zaman pertengahan dari Istanbul anggap Balasagun (sekarang di Kyrgyzstan) sebagai pusatnya.
    >
-   > Dia belajar bahasa Rusia dan Arab di sekolah, dan bahasa menjadi "pintu masuk untuk menemui semula dunia baru."
-
-## Tema Utama: 
-
-Kata pengantar bermula dengan perspektif "geografi sejarah"—lokasi pusat sejarah dunia bukanlah pemalar geografi, sebaliknya dibina oleh ingatan, pendidikan, dan naratif kuasa; pusat yang diajar di dalam bilik darjah selalunya hanyalah pusat yang dipilih oleh pemenang untuk anda lihat.
-
-## Cadangan Teras: Kawasan antara Timur dan Barat ialah "paksi putaran bumi"
-
-Mengikuti pengalaman peribadinya, Frankopan membentangkan cadangan menyeluruh buku itu:
-
-"Malah, selama beribu-ribu tahun, rantau yang menghubungkan Eropah dan Pasifik, yang terletak di antara Timur dan Barat, telah menjadi paksi putaran bumi."
-
-Beliau mentakrifkan kawasan ini sebagai: dari pantai timur Mediterranean dan Laut Hitam ke Himalaya, merangkumi padang rumput Asia Tengah, Caucasus, Mesopotamia, Parsi, Afghanistan, utara India, dan kawasan pedalaman yang luas yang kini dikategorikan sebagai sebahagian daripada bahagian "Timur Dekat-Timur Tengah-Timur Jauh".
-
-Beliau mengakui bahawa wilayah ini sering dilabel secara negatif dalam pendapat umum kontemporari: negara-negara Asia Tengah seperti Kazakhstan dan Uzbekistan, wilayah yang tidak menentu seperti Afghanistan, Iran, Iraq, dan Syria, dan contoh balas kepada "amalan terbaik demokrasi" seperti Rusia dan Azerbaijan; malah dia menyenaraikan, titik demi titik, kritikan media Barat terhadap pilihan raya negara ini, kronisme, hak asasi manusia, dan kawalan media.
-
-Bagaimanapun, dia membalikkan penilaiannya: negara-negara ini sama sekali tidak berada di pinggiran hal ehwal global, tetapi telah menjadi pusat interaksi antarabangsa sejak zaman purba.
-
-Beliau memberikan tiga alasan:
-
-1. Asal-usul awal tamadun dan tahap pembangunan bandar yang tinggi:
-   > Hampir 5,000 tahun dahulu, Harappa dan Mohenjo-daro, di Lembah Sungai Indus, wujud di sini, dengan populasi berpuluh-puluh ribu, dan jalan-jalan dan sistem kumbahan sangat canggih sehingga "Eropah beribu-ribu tahun kemudian tidak dapat dibandingkan"; 
-   > 
-   > Babylon, Nineveh, Uruk, dan Akkad di Mesopotamia terkenal dengan seni binanya yang mengagumkan; Rekod sejarah China menunjukkan bahawa Bactrians (sekarang Afghanistan utara) di sepanjang Sungai Amu Darya mahir dalam rundingan dan perdagangan, dan modal mereka adalah pasar tempat barang-barang dari dekat dan jauh berkumpul.
-2. Tempat lahirnya tempat lebur agama dan bahasa utama:
-   > Agama Yahudi, Kristian, Islam, Buddha, dan Hindu bertembung di sini; Bahasa Indo-Eropah, Semitik, Sino-Tibet, Altaic, Turkic, dan Caucasian bersaing dan bercampur di sini; empayar besar bangkit dan jatuh di sini, dan kesan konflik dan peperangan dapat dirasai beribu batu jauhnya.
-3. Rangkaian Dunia yang Saling Berkait Mendalam:
-   > Melihat sejarah dari perspektif ini mendedahkan dunia yang terjalin—peristiwa padang rumput Asia Tengah bergema di Afrika Utara, peristiwa Baghdad bergema di Scandinavia, dan penemuan baharu Amerika mempengaruhi harga komoditi China, yang membawa kepada lonjakan permintaan untuk kuda di utara India. 
+   > Pengalaman-pengalaman ni buat dia nak faham Rusia dan Asia Tengah, Parsi dan Mesopotamia. Dia nak tengok agama Kristian bermula dari sudut pandang Asia, tengok Perang Salib dari kaca mata orang di Constantinople, Baitulmaqdis, Baghdad, dan Kaherah, dan tengok dua Perang Dunia dari Afghanistan dan India, bukan dari Flanders atau Front Timur.
    >
-   > Gegaran ini merebak di sepanjang rangkaian yang sama, mengikuti jejak jemaah haji, tentera, pengembala, dan pedagang, disertai dengan perdagangan, pertukaran idea, penyesuaian bersama, dan penghalusan; yang disebarkan bukan sahaja kekayaan, tetapi juga kematian, keganasan, penyakit, dan bencana.
+   > Dia belajar bahasa Rusia dan Arab di sekolah, dan bahasa jadi "pintu untuk jumpa semula dunia baharu."
 
-## Bandar Terlupa dan Pusat Ilmu - Memulihkan Sejarah Timur
+## Pandangan Utama
 
-Frankpan menggunakan banyak bandar dan sarjana yang dikaburkan oleh pendapat umum moden untuk berhujah bahawa "pusat tamadun telah lama berada di pedalaman Eurasia":
+Titik mula prakata ialah "geografi sejarah," iaitu pusat sejarah dunia bukan fakta geografi yang tetap. Ia dibina melalui ingatan, pendidikan, dan cerita yang dicipta oleh pihak berkuasa. Jadi pusat yang diajar dalam kelas selalunya cuma pusat yang pemenang nak kita tengok.
 
-- Pembasmian Memori Bandar:
-   > Hari ini, apabila orang bercakap tentang Kabul, mereka tidak lagi mengaitkannya dengan zaman Babur, pengasas Empayar Mughal, mengusahakan kebunnya di sana—pokok oren dan delima di sekeliling kolam dan padang rumput semanggi; apabila mereka bercakap tentang Iran, sejarah kegemilangan Empayar Parsi yang jauh telah hampir terpadam sepenuhnya; Merv digambarkan oleh ahli geografi abad ke-10 sebagai "bandar yang bahagia, bersih, elegan, bijak, luas dan selesa", "ibu kepada semua bandar";
+## Hujah Teras
+
+**Tanah di antara Timur dan Barat ialah "paksi yang dunia berpusing."**
+
+Selepas kisah peribadi tu, Frankopan kemukakan tesis untuk keseluruhan buku:
+"Selama beribu-ribu tahun, kawasan yang sambungkan Eropah dan Pasifik, yang terletak di antara Timur dan Barat, ialah paksi tempat bumi berpusing."
+
+Dia takrifkan kawasan ni sebagai: dari pantai timur Mediterranean dan Laut Hitam sampai ke Himalaya. Ia merangkumi padang rumput Asia Tengah, Caucasus, Mesopotamia, Parsi, Afghanistan, utara India, dan kawasan pedalaman luas yang kemudian dipecahkan kepada "Timur Dekat," "Timur Tengah," dan "Timur Jauh."
+
+Dia mengaku kawasan ni selalu dilabel negatif dalam berita dan pendapat umum sekarang. Ada Asia Tengah seperti Kazakhstan dan Uzbekistan, ada kawasan tak stabil seperti Afghanistan, Iran, Iraq, dan Syria, dan ada Rusia dan Azerbaijan yang selalu dijadikan contoh "bukan demokrasi yang betul." Dia malah senaraikan satu-satu kritikan media Barat tentang pilihan raya, kronisme, hak asasi, dan kawalan maklumat di negara-negara tu.
+
+Tapi dia pusingkan penilaian tu. Kawasan ni langsung bukan pinggiran hal ehwal dunia. Dari zaman purba lagi, ia dah jadi pusat interaksi antarabangsa.
+
+Dia bagi tiga sebab:
+
+1. Tamadun awal dan bandar yang maju:
+   > Lebih 5,000 tahun dulu, Harappa dan Mohenjo-daro di Lembah Indus dah wujud, dengan penduduk puluhan ribu orang. Jalan dan sistem perparitan mereka begitu canggih sampai Eropah tak mampu menandinginya selama beribu tahun. Bandar Mesopotamia seperti Babylon, Nineveh, Uruk, dan Akkad terkenal dengan bangunan besar mereka. Catatan Cina pula cerita tentang orang Bactria (sekarang utara Afghanistan) di tebing Sungai Amu Darya, yang handal berunding dan berdagang. Ibu kota mereka jadi pasar tempat barang dari dekat dan jauh berkumpul.
+2. Tempat lahir agama dan peleburan bahasa:
+   > Yahudi, Kristian, Islam, Buddha, dan Hindu bertembung di sini. Bahasa Indo-Eropah, Semitik, Sino-Tibet, Altaik, Turkik, dan Kaukasia digunakan dan bercampur di sini. Empayar besar naik dan jatuh di sini, dan kesan peperangan mereka boleh dirasa beribu batu jauhnya.
+3. Dunia yang saling berkait rapat:
+   > Bila lihat sejarah dari kawasan ni, kita nampak satu jaringan. Apa yang berlaku di padang rumput Asia Tengah boleh dirasa sampai ke Afrika Utara. Peristiwa di Baghdad boleh bergema sampai ke Scandinavia. Penemuan baharu di Amerika boleh ubah harga barang di China, dan itu pula boleh buat permintaan kuda di utara India melonjak. Gegaran ni merebak melalui laluan yang sama, dibawa oleh jemaah haji, tentera, penggembala, dan pedagang. Yang bergerak bukan cuma kekayaan, tapi juga perdagangan, pertukaran idea, dan penyesuaian. Tapi bersama-sama tu ikut sekali maut, keganasan, penyakit, dan bencana.
+
+## Bandar Yang Dilupakan dan Pusat Ilmu: Memulihkan Nama Timur
+
+Frankopan guna banyak bandar dan sarjana yang selalu terlindung dalam pendapat umum moden. Tujuannya nak tunjuk yang "pusat tamadun dah lama berada di pedalaman Eurasia":
+
+- Bandar yang dah dipadam daripada ingatan:
+  > Bila sebut Kabul hari ini, orang takkan terfikir Babur, pengasas Empayar Mughal, yang pernah jaga taman di sana. Ada kolam dikelilingi pokok oren dan delima, dan padang semanggi. Bila sebut Iran, kegemilangan Empayar Parsi zaman dahulu dah hampir hilang dari ingatan orang. Merv pula digelar oleh ahli geografi abad ke-10 sebagai "bandar yang gembira, bersih, anggun, bijaksana, luas dan selesa," dan "ibu kepada segala bandar."
+  > Rayy (dekat Tehran sekarang) pula dibandingkan oleh sarjana zaman itu sebagai "pengantin lelaki bumi" dan "karya paling cantik" di dunia.
+
+- Pusat ilmu yang bergerak ke timur dan kembali ke barat:
+  > Constantinople, Damsyik, Isfahan, Samarkand, Kabul, dan Kashgar disambungkan oleh perpustakaan, masjid, gereja, dan menara cerap bintang, sampai jadi satu rangkaian budaya.
+  > Sarjana macam Ibn Sina (Avicenna), al-Biruni, dan al-Khwarizmi ialah gergasi dalam bidang astronomi dan perubatan.
+  > Dia tegaskan yang sebelum zaman moden, pusat ilmu terbaik dunia bukan di "Oxford, Cambridge, Harvard, dan Yale" di Eropah dan Barat. Tempat tu ialah Baghdad, Balkh, Bukhara, dan Samarkand.
+
+- Kemajuan datang daripada pertukaran:
+  > Bandar-bandar dan penduduk di Jalan Sutera maju atas sebab yang jelas: mereka berdagang, berkongsi idea, dan belajar antara satu sama lain. Falsafah, sains, bahasa, dan agama dapat ilham dan berkembang melalui pertukaran tu.
+  > Dia petik kata-kata Raja Wuling dari Zhao pada tahun 307 SM: "Orang bijak sentiasa berubah mengikut zaman... Sekadar ikut undang-undang lama tak cukup untuk menonjol, dan sekadar meniru orang dahulu tak cukup untuk uruskan zaman sekarang." Maksudnya, pemerintah zaman purba pun sedar pentingnya ikut peredaran zaman.
+
+## Macam Mana Eropah Jadi "Pusat Baharu": Zaman Penemuan dan Perebutan Hak Mentafsir Sejarah
+
+Titik balik utama dalam prakata ialah bagaimana pusat Eropah dibina dalam zaman moden. Ini juga jadi garis masa untuk bab-bab seterusnya:
+
+1. Dua pelayaran laut pecahkan sistem perhubungan lama:
+   > Sekitar tahun 1490-an, Columbus seberangi Atlantik dan bukakan jalan ke tanah yang tak pernah dijejak orang Eurasia. Vasco da Gama pula pusing hujung selatan Afrika dan sampai ke India, bukakan laluan dagang laut baharu.
    >
-   > Rayy (berhampiran Teheran masa kini) telah dibandingkan oleh sarjana kontemporari dengan "pengantin lelaki di bumi" dan "karya seni yang paling indah" di dunia.
-
-- Anjakan Pusat Pengetahuan Ke Timur dan Barat:
-   > Constantinople, Damsyik, Isfahan, Samarkand, Kabul, dan Kashgar dihubungkan oleh perpustakaan, gereja besar, gereja, dan menara pengawas astronomi, membentuk rangkaian budaya;
+   > Penemuan ni ubah cara perdagangan dan perhubungan, dan pusat politik serta ekonomi dunia beralih dengan besar-besaran. Eropah Barat tiba-tiba berubah dari kawasan terpencil jadi hab perdagangan dan pengangkutan global. Dalam sekelip mata, ia jadi pusat baharu antara Timur dan Barat.
+2. Peralihan pusat ni datang bersama perebutan hak mentafsir sejarah:
+   > Kebangkitan Eropah mencetuskan persaingan kuasa yang sengit. Pada masa yang sama, ia juga satu perebutan untuk siapa yang berhak tafsir sejarah.
    >
-   > Ulama termasuk gergasi astronomi dan perubatan seperti Ibn Sina (Avicenna), Biruni, dan ulama Khwarazmian.
+   > Bila berebut sumber dan laluan laut, orang mula tonjolkan peristiwa, idea, dan kepercayaan sejarah yang boleh dipakai dalam perang ideologi:
+   > - Patung jeneral berjubah toga naik di mana-mana, seolah-olah wira Rom purba.
+   > - Bangunan klasik yang megah dibina, untuk tunjuk yang dunia moden Barat ialah pewaris kegemilangan dunia purba.
    >
-   > Tegasnya, sebelum kemunculan kemodenan, pusat ilmu tertinggi dunia bukanlah di Eropah dan Barat, seperti Oxford, Cambridge, Harvard, dan Yale, tetapi di Baghdad, Balkh, Bukhara, dan Samarkand.
+   > Sejarah dipusing dan dipergunakan untuk cipta ilusi: kebangkitan Barat dianggap semula jadi, tak dapat dielakkan, dan dah lama berlaku.
 
-- Kemajuan Melalui Pertukaran:
-   > Pembangunan dan kemajuan bandar-bandar Jalan Sutera dan penduduknya mempunyai sebabnya—komunikasi perdagangan, pertukaran intelektual, dan pembelajaran bersama; falsafah, sains, bahasa, dan agama mendapat inspirasi dan pengembangan melalui pertukaran.
+## Pusat Bumi: Menutup Metafora Geografi
+
+Prakata ditutup dengan mitos Yunani. Zeus lepaskan dua helang dari hujung bumi yang berlawanan, dan suruh mereka terbang ke arah satu sama lain. Tempat kedua-dua helang bertemu didirikan batu omphalos, "pusat bumi," tempat manusia dapat berhubung dengan tuhan.
+
+Frankopan kata dia pernah lama fikir di mana dua helang tu akan bertemu kalau dilepaskan dari pantai barat Atlantik dan pantai Pasifik China. Tak kira macam mana dia ukur, titik pertemuannya sentiasa berada di antara Laut Hitam dan Himalaya.
+
+Lepas tu dia kembali kepada masalah istilah. Orang Eropah bahagikan Asia kepada Timur Dekat, Timur Tengah, dan Timur Jauh. Makna dan lokasi "Timur Tengah" pun asyik berubah. Perkataan "Mediterranean" sendiri bermaksud "tengah bumi." Tapi dia tekankan yang "tengah bumi" yang sebenar bukan laut yang memisahkan Eropah dan Afrika Utara. Tengah bumi yang sebenar ialah jantung Asia.
+
+Di hujung prakata, dia terangkan tujuan dia menulis: untuk tanya soalan baharu, terokai bidang baharu, kaji kumpulan dan wilayah yang dah lama diabaikan, cari semula kebenaran sejarah, dan biar pembaca lihat sejarah dari sudut yang berbeza.
+
+## Prakata Edisi Cina
+(Ditulis selepas buku ini diterbitkan pada Ogos 2015)
+
+1. Tujuan menulis dan cara dia lihat dirinya:
+   > Dia tak nak tulis buku yang sengaja nak buat kecoh. Buku ni ialah "sejarah dunia yang benar-benar baharu." Bukan cuma pasal Eropah atau Barat, bukan cuma pasal Rusia dan Timur Tengah, dan bukan cuma pasal China atau India. Ia tengok barang dagangan, agama, bahasa dan seni, keganasan dan penyakit, serta naik dan jatuhnya negara-negara, dan cuba jelaskan maksud zaman kita sekarang.
    >
-   > Beliau memetik kata-kata Raja Wuling dari Zhao pada 307 SM: "Orang bijak menyesuaikan diri dengan perubahan... merit mengikut undang-undang tidak mencukupi untuk meninggikan dunia; pembelajaran orang dahulu tidak mencukupi untuk mengawal masa kini." Ini menggambarkan bahawa pemerintah zaman dahulu memahami kepentingan untuk mengikuti perkembangan zaman.
-
-## Bagaimana Eropah Menjadi "Pusat Baharu" - Penemuan Hebat dan Perjuangan untuk Tafsiran Sejarah
-
-Titik perubahan utama dalam kata pengantar adalah menerangkan bagaimana Eurocentrism dibina pada zaman moden—ini juga menandakan permulaan garis masa untuk bab seterusnya buku:
-
-1. Dua ekspedisi maritim mengganggu sistem komunikasi lama:
-   > Sekitar tahun 1490-an, Columbus menyeberangi Atlantik, membuka jalan ke wilayah yang belum pernah diterokai oleh orang Eurasia; Vasco da Gama mengelilingi hujung selatan Afrika dan sampai ke India, membuka laluan perdagangan maritim baharu.
+   > Penulisannya cuba memenuhi pembaca biasa dan pakar. Dari jauh ia kena menarik, dan bila dekat pun ia mesti boleh dipercayai.
+2. Keadaan semasa dan "kepulangan paksi":
+   > Prakata ni kaitkan keadaan sekitar 2015: kucar-kacir di Timur Tengah, kekejaman ISIS dan Taliban serta kemusnahan tapak bersejarah, kedudukan Rusia selepas menganeksasi Crimea, kontroversi operasi ketenteraan Amerika di Iraq dan Afghanistan, serta kebangkitan ekonomi Asia, terutamanya China, dan ketegangan di Laut China Selatan.
    >
-   > Penemuan baharu ini mengubah landskap komunikasi dan perdagangan, menyebabkan perubahan besar dalam pusat politik dan ekonomi dunia: Eropah Barat tiba-tiba berubah daripada wilayah tertutup menjadi hab pengangkutan dan perdagangan global, menjadi pusat baharu antara Timur dan Barat dalam sekelip mata.
-2. Peralihan di tengah disertai dengan perjuangan untuk tafsiran sejarah:
-   > Kebangkitan Eropah mencetuskan persaingan kuasa yang sengit, yang juga merupakan persaingan untuk hak untuk mentafsir sejarah.
+   > Pendapat dia, paksi yang dunia berpusing tu sedang beralih. Ia berpindah balik ke tempat yang dah menggerakkannya selama seribu tahun, iaitu Jalan Sutera.
+3. Globalisasi bukan benda baharu:
+   > Lebih 20 kurun dulu, nenek moyang kita dah berusaha kumpul maklumat dari pelbagai negara. Mereka hantar utusan dan cari pasaran terbaik serta bandar di seberang padang pasir dan gunung. Laporan mereka cuba bagi maklumat dan kebijaksanaan kepada pemerintah di Rom, Baghdad, Luoyang, Beijing, Chitral, Kochi, Fustat, Fez, Kiev, Moscow, London, dan Seville, tentang perdagangan, risiko, dan untung.
    >
-   > Dengan perjuangan untuk mengawal sumber dan laluan maritim, orang ramai menekankan semula peristiwa sejarah, idea dan konsep yang boleh digunakan dalam perjuangan ideologi:
-
-- Patung jeneral berjubah toga sering didirikan, menyerupai pahlawan Rom kuno;
-- Bangunan klasik yang megah terus dibina, melambangkan kesinambungan kegemilangan dunia purba.
-
-Sejarah telah diputarbelitkan dan dieksploitasi untuk mencipta ilusi bahawa kebangkitan Barat bukan sahaja semula jadi dan tidak dapat dielakkan, tetapi juga telah lama wujud dan berterusan.
-
-## Pusat Bumi - Konvergensi Metafora Pusat Geografi
-
-Kata pengantar diakhiri dengan mitos Yunani: Zeus melepaskan seekor helang dari setiap hujung bumi, menyebabkan mereka terbang ke arah satu sama lain; tempat di mana kedua-dua helang bertemu ialah Omphalos ("pusar bumi"), tempat untuk komunikasi antara manusia dan tuhan.
-
-Frankopan berkata dia telah berulang kali membayangkan lokasi di mana dua elang, bermula dari pantai barat Atlantik dan pantai Pasifik China, akan bertemu di pedalaman—tidak kira bagaimana seseorang mengukur dengan jari mereka, titik pertemuan akan sentiasa berada di suatu tempat di antara Laut Hitam dan Himalaya.
-
-Dia kemudian kembali kepada kritikan terminologi: Orang Eropah membahagikan Asia kepada Timur Dekat, Timur Tengah, dan Timur Jauh; makna dan lokasi "Timur Tengah" sentiasa berubah-ubah. Perkataan "Mediterranean" sendiri bermaksud "pusat bumi"—tetapi beliau menekankan bahawa "pusat bumi" yang sebenar bukanlah laut yang membelah Eropah dan Afrika Utara, tetapi tepatnya di tengah-tengah Asia.
-
-Pada penghujung mukadimah, beliau menyatakan tujuannya secara bertulis: untuk menimbulkan persoalan baharu, meneroka bidang baharu, mengkaji kumpulan etnik dan wilayah yang telah diabaikan turun-temurun, menemui semula kebenaran sejarah, dan membenarkan pembaca memerhati sejarah dari perspektif yang berbeza.
-
-## Prakata kepada Edisi Bahasa Cina
-(Ditulis selepas diterbitkan pada Ogos 2015)
-
-1. Niat Menulis dan Kedudukan Diri:
-   > Beliau tidak bercadang untuk menulis buku sensasi atau kontroversi; buku ini adalah "sejarah dunia yang benar-benar baru," bukan hanya tentang Eropah atau Barat, bukan hanya tentang Rusia dan Timur Tengah, bukan hanya tentang China atau India, tetapi meneliti barangan dan komoditi, kepercayaan agama, bahasa dan seni, keganasan dan penyakit, dan kebangkitan dan kejatuhan negara-negara, cuba menjelaskan kepentingan zaman kita.
+   > Lebih dua ribu tahun dulu, rangkaian Jalan Sutera dah sambungkan pantai Pasifik China dengan pantai Atlantik Afrika dan Eropah. Ia melalui Teluk Parsi, Lautan Hindi, dan laluan darat merentasi pergunungan tinggi Asia.
+4. Asal usul sejarah "Inisiatif Jalur dan Jalan":
+   > Dia lihat Inisiatif Jalur dan Jalan China yang diumumkan pada 2013 sebagai kebangkitan semula ingatan tentang kemakmuran lama. Ia tentang mendorong perdagangan, melabur dalam laluan darat dan laut, dan membina kerjasama serta pertukaran, sambil mengikut jejak pengembara dan orang bijak zaman dulu. Bezanya cuma pada kelajuan: perjalanan lebih pantas, urus niaga besar lebih cepat, dan pembelajaran bersama lebih laju.
    >
-   > Penulisan ini bertujuan untuk memenuhi keperluan pembaca umum dan khusus: menawan dari jauh, dan boleh dipercayai dari dekat.
-2. Landskap Kontemporari dan Penghakiman "Axis Return":
-   > Kata pengantar menghubungkan keadaan sekitar 2015—kekacauan di Timur Tengah, kekejaman ISIS dan Taliban serta pemusnahan tapak bersejarah; Keadaan antarabangsa Rusia selepas mengilhakan Crimea; kontroversi mengenai operasi ketenteraan AS di Iraq dan Afghanistan; peningkatan ekonomi Asia, terutamanya China, dan ketegangan di Laut China Selatan.
-   >
-   > Dia menilai bahawa paksi putaran dunia sedang beralih—kembali ke tempat yang telah mengekalkannya berputar selama beribu tahun, Jalan Sutera.
-3. Globalisasi bukanlah fenomena baru:
-   > Lebih 20 abad yang lalu, nenek moyang kita rajin mengumpul maklumat dari pelbagai negara, menghantar utusan khas, dan menerokai pasar dan bandar terbaik di seberang padang pasir dan gunung. Laporan berusaha untuk memberikan maklumat dan kebijaksanaan kepada pemerintah Rom, Baghdad, Luoyang, Beijing, Jitra, Kochi, Fustat, Fez, Kiev, Moscow, London, dan Seville, melaporkan pertukaran perdagangan, risiko dan faedah.
-   >
-   > Lebih dua ribu tahun lalu, rangkaian Jalan Sutera menghubungkan pantai Pasifik China dengan pantai Afrika dan Atlantik Eropah, merentasi Teluk Parsi, Lautan Hindi dan laluan darat merentasi bumbung Asia.
-4. Asal-usul Sejarah "Inisiatif Jalur dan Jalan":
-   > Beliau memahami "Inisiatif Jalur dan Jalan" China yang dicadangkan pada 2013, sebagai kebangkitan semula kenangan kemakmuran yang telah lama dilupakan—menggalakkan perdagangan, pelaburan dalam laluan darat dan laut, dan mewujudkan hubungan kerjasama dan pertukaran, mengikut jejak pengembara dan orang bijak dahulu; satu-satunya perbezaan terletak pada kelajuan: kelajuan perjalanan, transaksi perdagangan berskala besar, dan pertukaran dan pembelajaran bersama.
-
-Pembukaan pantas membawa kemungkinan dan peluang baharu, tetapi juga memberikan cabaran biasa seperti perubahan geopolitik dan peranan negara dalam mengawal selia tingkah laku rakyat dan keselamatan dan kemakmuran negara lain.
+   > Keterbukaan yang pantas membawa peluang baharu, tapi juga cabaran bersama, seperti perubahan geopolitik, dan peranan negara dalam mengawal tingkah laku rakyat serta menjaga keselamatan dan kemakmuran negara lain.
 
 ## Analisis Teras: Hujah Utama Frankopan
 
-Bahagian ini mengekstrak hujah-hujah teras yang telah dibentangkan dalam mukaddimah dan berjalan di seluruh buku, membandingkannya satu demi satu dengan perspektif yang berbeza daripada tradisi sejarah dan sarjana lain mengenai topik yang sama.
+Bahagian ni mengeluarkan hujah utama yang dibentangkan dalam prakata dan akan diulang sepanjang buku. Setiap satu dibandingkan dengan pandangan tradisi sejarah dan sarjana lain tentang topik yang sama.
 
-1. Hujah Pertama: Paksi sebenar sejarah dunia terletak di pedalaman Eurasia, "antara Timur dan Barat," bukan Mediterranean atau Eropah Barat.
-   > Hujah Frankopan: Mediterranean yang dipanggil "pusat bumi" adalah soal menamakan hegemoni; asal usul tamadun, kelahiran agama, kebangkitan dan kejatuhan empayar, dan pusat ilmu telah lama terletak di kawasan antara pantai timur Laut Hitam dan Himalaya; model yang dipanggil Eurocentric hanya terbentuk selepas penemuan hebat pada akhir abad ke-15 dan telah dimantapkan lagi oleh naratif sejarah.
-2. Hujah Kedua: Kedudukan tengah Eropah adalah hasil daripada peralihan dalam perdagangan maritim moden dan pembinaan ideologi
-   > Hujah Frankopan: Pelayaran Columbus dan Vasco da Gama mengubah corak perdagangan, mengubah Eropah Barat daripada pinggir menjadi hab; seterusnya, Eropah yang semakin meningkat secara serentak bersaing untuk "hak untuk mentafsir sejarah," mencipta ilusi bahawa "kebangkitan Barat adalah semula jadi dan sudah lama wujud" melalui patung, seni bina, dan penulisan sejarah.
-3. Hujah Ketiga: Globalisasi adalah fenomena purba; rangkaian maklumat, barangan dan idea merentasi benua wujud dua ribu tahun dahulu.
-   > Hujah Frankopan: Pemerintah kota seperti Rom, Baghdad, Luoyang, Beijing, Kaherah, Moscow, dan London, pada zaman dahulu, mengetahui tentang pasaran jauh, risiko dan kepentingan melalui laporan daripada utusan dan pedagang; agama, teknologi, penyakit dan keganasan tersebar di sepanjang rangkaian yang sama; "Inisiatif Jalur dan Jalan" hari ini ialah pengaktifan semula rangkaian purba ini.
-4. Hujah Empat: Pusat ilmu dan tamadun tertinggi telah lama terletak di Baghdad, Bukhara, dan Samarkand, bukan bandar universiti Eropah.
-   > Hujah Frankopan: Sebelum era moden, pusat-pusat ilmu terkemuka dunia adalah di Baghdad, Balkh, Bukhara, dan Samarkand; Avicenna, Biruni, dan Khwarezm adalah gergasi dalam astronomi dan perubatan; Status Eropah kemudiannya sebagai "Oxford, Cambridge, Harvard, dan Yale" adalah perkembangan kemudian. 
-5. Hujah Lima: Pusat Graviti di Dunia Kontemporari "Beralih Kembali" ke Jalan Sutera
-   > Hujah Franco Pan: Pergolakan di Timur Tengah pada awal abad ke-21, situasi Rusia, dilema perang Amerika Syarikat, kebangkitan China dan situasi di Laut China Selatan, semuanya menunjukkan bahawa paksi dunia beralih kembali ke tempat asalnya beribu-ribu tahun—Jalan Sutera; "Inisiatif Jalur dan Jalan" adalah manifestasi pulangan ini dari segi pengangkutan dan perdagangan.
+1. Hujah pertama: paksi sebenar sejarah dunia ialah pedalaman Eurasia, "antara Timur dan Barat," bukan Mediterranean atau Eropah Barat.
+   > Hujah Frankopan: Mediterranean yang dipanggil "tengah bumi" ialah contoh penguasaan melalui penamaan. Asal usul tamadun, kelahiran agama, naik jatuh empayar, dan pusat ilmu dah lama berada di kawasan antara pantai timur Laut Hitam dan Himalaya. Model yang berpusatkan Eropah baru terbentuk selepas penemuan besar akhir abad ke-15, dan naratif sejarah terus mengukuhkannya.
+2. Hujah kedua: kedudukan Eropah sebagai pusat ialah hasil peralihan perdagangan laut moden dan pembinaan ideologi.
+   > Hujah Frankopan: Pelayaran Columbus dan Vasco da Gama mengubah peta perdagangan dan menjadikan Eropah Barat hab, bukan lagi pinggiran. Eropah yang sedang naik kemudian berebut hak mentafsir sejarah. Melalui patung, bangunan, dan penulisan sejarah, mereka cipta ilusi bahawa kebangkitan Barat itu semula jadi dan sudah lama berlaku.
+3. Hujah ketiga: globalisasi ialah fenomena purba. Rangkaian maklumat, barang, dan idea merentasi benua dah wujud dua ribu tahun dulu.
+   > Hujah Frankopan: Pemerintah di bandar seperti Rom, Baghdad, Luoyang, Beijing, Kaherah, Moscow, dan London dah lama tahu tentang pasaran jauh, risiko, dan untung melalui laporan utusan dan pedagang. Agama, teknologi, penyakit, dan keganasan juga merebak melalui rangkaian yang sama. Inisiatif Jalur dan Jalan hari ini ialah mengaktifkan semula rangkaian purba ni.
+4. Hujah keempat: pusat ilmu dan tamadun tertinggi dah lama berada di Baghdad, Bukhara, dan Samarkand, bukan di bandar universiti Eropah.
+   > Hujah Frankopan: Sebelum zaman moden, pusat ilmu terbaik dunia berada di Baghdad, Balkh, Bukhara, dan Samarkand. Avicenna, al-Biruni, dan al-Khwarizmi ialah gergasi astronomi dan perubatan. Kedudukan Eropah sebagai rumah "Oxford, Cambridge, Harvard, dan Yale" datang kemudian.
+5. Hujah kelima: pusat graviti dunia kontemporari sedang "berpindah balik" ke Jalan Sutera.
+   > Hujah Frankopan: Kekacauan di Timur Tengah, kedudukan Rusia, kesukaran Amerika dalam perang-perangnya, serta kebangkitan China dan ketegangan di Laut China Selatan, semuanya tunjuk bahawa paksi dunia kembali ke tempat ia mula berpusing beribu tahun dulu, iaitu Jalan Sutera. "Inisiatif Jalur dan Jalan" ialah bentuk kepulangan ni dalam pengangkutan dan perdagangan.
 
 ## Rangka Kerja Keseluruhan
 
-Dalam kata pengantar, Frankopan telah pun menetapkan empat tunggak untuk keseluruhan buku:
+Dalam prakata, Frankopan dah dirikan empat tiang untuk keseluruhan buku:
 
-1. Tiang Geografi:
-   > Pusat sejarah dunia terletak di antara Timur dan Barat di pedalaman Eurasia, bukan di Mediterranean atau Eropah Barat;
-2. Tonggak Sejarah:
-   > Naratif Eurosentrik adalah hasil daripada peralihan perdagangan moden dan pembinaan ideologi, yang memerlukan pemeriksaan semula sejarah dari perspektif pemenang;
-3. Tiang Rangkaian:
-   > Barangan, agama, idea, teknologi, tentera, hamba, dan penyakit tersebar di sepanjang rangkaian Jalan Sutera yang sama, menunjukkan kesalinghubungan yang mendalam walaupun pada zaman dahulu;
-4. Tiang Kontemporari:
-   > Landskap geopolitik kontemporari sedang mengalami kembali ke pusat graviti; memahami sejarah Jalan Sutera adalah prasyarat untuk memahami peranan Timur Tengah, Rusia, Asia Tengah, Asia Selatan dan China.
+1. Tiang geografi:
+   > Pusat sejarah dunia terletak di antara Timur dan Barat, di pedalaman Eurasia, bukan di Mediterranean atau Eropah Barat.
+2. Tiang sejarah:
+   > Naratif berpusatkan Eropah ialah hasil peralihan perdagangan moden dan pembinaan ideologi. Sejarah perlu dinilai semula dari luar kaca mata pemenang.
+3. Tiang rangkaian:
+   > Barang dagangan, agama, idea, teknologi, tentera, hamba, dan penyakit merebak melalui rangkaian Jalan Sutera yang sama. Ini tunjuk kesalingan yang mendalam walaupun pada zaman purba.
+4. Tiang semasa:
+   > Landskap geopolitik hari ini sedang mengalami kepulangan pusat graviti. Memahami sejarah Jalan Sutera ialah kunci untuk faham peranan Timur Tengah, Rusia, Asia Tengah, Asia Selatan, dan China hari ini.
 
-[Bab 1, "Kelahiran Jalan Sutera"](chapter-01.md)
+[Bab 1: Kelahiran Jalan Sutera](chapter-01.md)

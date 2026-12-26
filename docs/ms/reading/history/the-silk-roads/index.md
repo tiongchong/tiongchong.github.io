@@ -1,46 +1,43 @@
+# *Jalan Sutera: Sejarah Baharu Dunia*
 
-# *Jalan Sutera: Sejarah Baru Dunia*
+## Pengarang
 
-## Pengarang: Peter Frankopan
+Peter Frankopan
 
-- Seorang ahli sejarah British kontemporari, kini merupakan Felo Penyelidik Kanan di Kolej Worcester, Oxford, dan Pengarah Pusat Oxford untuk Kajian Byzantine. Beliau telah memberi syarahan di Universiti Harvard, Universiti Princeton, Universiti Yale, Universiti Cambridge, Universiti New York, dan institusi lain, dan juga pernah berkhidmat sebagai penasihat khas kepada Pertubuhan Pembangunan Perindustrian Pertubuhan Bangsa-Bangsa Bersatu.
+- Ahli sejarah British masa kini. Dia sekarang Felo Penyelidik Kanan di Worcester College, Oxford, dan mengetuai Pusat Penyelidikan Byzantine Oxford. Dia pernah bagi kuliah di Harvard, Princeton, Yale, Cambridge, NYU dan tempat-tempat lain, dan pernah jadi penasihat khas untuk UNIDO (Pertubuhan Pembangunan Perindustrian Pertubuhan Bangsa-Bangsa Bersatu).
+- Latar belakang akademik: dia pakar sejarah Byzantine, iaitu kajian tentang Empayar Rom Timur, dunia yang berpusat di Constantinople dari abad ke-4 hingga ke-15, merangkumi Mediterranean, Eropah Timur dan Asia Kecil.
+> * Macam mana latar belakang ni bentuk buku ini:
+>   1. Byzantium terletak betul-betul di tempat pantai timur Mediterranean bertemu padang rumput Eurasia, jadi dia memang sesuai untuk tengok sejarah dari "antara Timur dan Barat."
+>   2. Latihan utamanya ialah sejarah empayar, diplomasi, dan menyemak sumber. Sebab tu buku ni banyak bercakap pasal Mediterranean timur, Parsi, dan Mesopotamia. Itu kawasan dia.
 
-- Latar Belakang Akademik: Penyelidik sejarah Byzantine (Sejarah Empayar Rom Timur, dunia Mediterranean-Eropah-Asia Timur berpusat di Constantinople dari abad ke-4 hingga ke-15).
-
-> * Pengaruh latar belakang ini terhadap penulisan buku ini:
-> 1. Byzantium terletak di persimpangan pantai timur Mediterranean dan padang rumput Eurasia, secara semula jadi menjadikannya pemerhati sejarah "antara Timur dan Barat."
-> 2. Latihan terasnya terletak dalam sejarah empayar, sejarah diplomatik, dan kritikan teks. Liputan meluas buku ini mengenai Mediterranean timur, Parsi, dan Mesopotamia berpunca daripada asas akademik ini.
-
-## Maklumat Asas tentang Buku
+## Maklumat Buku
 
 **Tajuk**:
+> *Jalan Sutera: Sejarah Baharu Dunia*
 
->Jalan Sutera: Sejarah Baru Dunia
+**Penerbit (edisi Cina)**:
+> CITIC Press
 
-**Penerbit**:
+**Tajuk asal**:
+> *The Silk Roads: A New History of the World*
 
->CITIC Press
+**Edisi pertama**:
+- Ogos 2015, Bloomsbury, London;
+- 2017, Knopf/Vintage, edisi Amerika;
+- 2018, CITIC Press, edisi Cina ringkas.
 
-**Tajuk Asal**:
+**Struktur**:
+> Buku ni ada 25 bab dan meliputi zaman dari Empayar Parsi (Achaemenid) sekitar abad ke-6 SM sampai ke awal abad ke-21 (Perang Iraq, Afghanistan, ISIS). Selain prakata, tajuk bab kebanyakannya berbentuk metafora, macam "Kelahiran Jalan Sutera," "Jalan Iman," "Jalan Kristus," "Jalan Perubahan," "Jalan Kesalingan," dan "Jalan Krisis". Jadi ia disusun ikut tema, bukan ikut tarikh secara ketat.
 
->Jalan Sutera: Sejarah Baru Dunia
 
-**Edisi Pertama**:
+## Takrifan Idea Utama
 
-- Ogos 2015, Bloomsbury Publishing, London, edisi pertama Inggeris;
-- Edisi Knopf/Vintage AS 2017;
-- 2018 CITIC Press edisi Bahasa Cina Ringkas.
-
-**Struktur:**
-> Buku ini mengandungi 25 bab, menceritakan zaman dari Empayar Parsi (Dinasti Achaemenid) sekitar abad ke-6 SM hingga awal abad ke-21 (Perang Iraq, Afghanistan, ISIS). Selain daripada kata pengantar, tajuk bab selalunya berbentuk metafora (cth., "Kelahiran Jalan Sutera," "Jalan Iman," "Jalan Kristus," "Jalan Perubahan," "Jalan Simbiosis," "Jalan Krisis"), menyusun bahan secara tematik dan bukannya mengikut kronologi.
-
-## Tajuk dan Definisi Konsep Teras
-> "Jalan Sutera" dalam tulisan Frankopan bukanlah laluan perdagangan sempit berasaskan darat yang menghubungkan Chang'an (Xi'an) semasa dinasti Han dan Tang dengan Mediterranean, terutamanya untuk perdagangan sutera.
+> "Jalan Sutera" yang Frankopan maksudkan bukanlah laluan darat sempit yang sambungkan Chang'an (Xi'an) zaman Han dan Tang dengan Mediterranean, yang fokusnya cuma perdagangan sutera.
 >
-> Dalam mukaddimahnya, beliau secara eksplisit mengesan asal usul istilah "Jalan Sutera" (Seidenstraßen), nama yang dicipta secara rasmi oleh ahli geografi Jerman Ferdinand von Richthofen pada akhir abad ke-19. Dia sendiri mengembangkannya ke dalam metafora rangkaian: rangkaian perdagangan dan pertukaran yang komprehensif membentang dari Mediterranean dan pantai timur Laut Hitam ke Himalaya, padang rumput Asia Tengah, Teluk Parsi, Lautan Hindi, dan pantai Pasifik China, menghubungkan barangan, kekayaan, agama, pemikiran, bahasa, seni, teknologi, tentera, hamba, penyakit, dan keganasan.
+> Dalam prakata, dia kesan asal nama tu: "Jalan Sutera" (*Seidenstraßen*) dicipta secara rasmi oleh ahli geografi Jerman, Ferdinand von Richthofen, akhir abad ke-19. Frankopan pula luaskannya jadi metafora rangkaian: laluan yang bermula dari Mediterranean dan pantai timur Laut Hitam, terus ke Himalaya, padang rumput Asia Tengah, Teluk Parsi, Lautan Hindi, dan pantai Pasifik China. Sepanjang laluan ni bergerak barang dagangan, kekayaan, agama, idea, bahasa, seni, teknologi, tentera, hamba, penyakit, dan keganasan.
 >
-> Dalam analoginya sendiri, laluan ini adalah "sistem saraf pusat seluruh dunia," yang menghubungkan orang dan wilayah yang berbeza bersama-sama. Sama seperti anatomi menerangkan fungsi manusia, memahami rangkaian ini adalah penting untuk memahami cara dunia berfungsi.
+> Dalam bahasa dia sendiri, laluan-laluan ni ialah "sistem saraf pusat dunia." Ia sambungkan bangsa dan wilayah yang berbeza, macam anatomi terangkan cara badan berfungsi. Kalau nak faham cara dunia ni berjalan, kita kena faham sambungan-sambungan ni dulu.
 
-[Mukadimah](preface.md)
+[Prakata](preface.md)
 
-[Bab 1, "Kelahiran Jalan Sutera"](chapter-01.md)
+[Bab 1: Kelahiran Jalan Sutera](chapter-01.md)

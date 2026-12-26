@@ -8,6 +8,12 @@ repo_url = "https://github.com/tiongchong/tiongchong.github.io"
 docs_dir = "docs"
 site_dir = "site"
 
+# Tally feedback block on content pages (see the script for setup)
+extra_javascript = [
+  "https://tally.so/widgets/embed.js",
+  "assets/javascripts/tally-feedback.js",
+]
+
 # English navigation (default)
 nav = [
   { "About" = "index.md" },

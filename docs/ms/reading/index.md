@@ -1,6 +1,6 @@
 # Bacaan
 
-Intipati dan refleksi daripada buku-buku yang dibaca — sejarah, biografi, pembentukan watak, dan penulisan bermakna. Catatan ditambah secara berperingkat seiring pembacaan, merakam apa yang terus tinggal dalam fikiran dan hati.
+Coretan dan renungan daripada buku-buku yang saya baca, kebanyakannya sejarah, biografi, perwatakan, dan idea. Catatan ni saya kemas sikit-sikit sambil baca setiap buku, simpan bahagian yang betul-betul melekat dalam kepala.
 
 ## Sejarah
 

@@ -14,4 +14,6 @@ Lebih utama daripada segalanya, hidup saya berteraskan iman Kristian. Laman ini 
 
 - [Projek & Pertukangan](projects/index.md) — catatan praktikal daripada eksperimen kejuruteraan, pengesahan teknikal, dan hasil kerja tangan.
 
+<button data-tally-open="X5q6aV" data-tally-emoji-text="👋" data-tally-emoji-animation="wave">Hantar maklum balas</button>
+
 Catatan di sini tidak mendakwa mempunyai segala jawapan. Ia sekadar rakaman tentang apa yang sedang saya pelajari, bina, dan pegang teguh sepanjang perjalanan—disediakan dalam tiga bahasa supaya keluarga, rakan-rakan, dan sesiapa sahaja dapat membaca dalam bahasa yang paling dekat di hati.

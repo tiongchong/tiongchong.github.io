@@ -14,4 +14,6 @@
 
 - [技术项目与手作](projects/index.md) — 工程实验、验证心得以及动手制作的真实记录。
 
+<button data-tally-open="xVZ8A9" data-tally-emoji-text="👋" data-tally-emoji-animation="wave">发送反馈</button>
+
 这里没有现成的标准答案，只有一位仍在路上学习、建造并持守所信之人的真实轨迹。内容以三种语文呈现，盼望家人、朋友与路上的同行者，都能用自己最熟悉、最自在的语言读到这些分享。

@@ -14,4 +14,6 @@ Most importantly, my life is anchored in Christian faith. This site is a quiet n
 
 - [Projects & Craft](projects/index.md) — practical notes from engineering experiments, technical validation, and hands-on making.
 
+<button data-tally-open="Vp8W6E" data-tally-emoji-text="👋" data-tally-emoji-animation="wave">Send feedback</button>
+
 Nothing here claims to have all the answers. It is simply a record of what I am learning, building, and holding fast to along the way—shared in three languages so family, friends, and fellow travelers can read in the language that feels most like home.
