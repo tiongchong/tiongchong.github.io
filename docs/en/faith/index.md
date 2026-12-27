@@ -11,3 +11,5 @@ This section gathers notes from daily devotion, Scripture reading, and structure
 [Notes](notes/index.md) gathers informal writings and reflections on the journey of faith — thoughts from Scripture reading, the seasons of the church calendar, and everyday life.
 
 - [Christmas Reflection: Celebrating from a Reformed Perspective](notes/christmas-reflection/index.md) — Starting from the incarnation, the principles of worship, and Christian liberty, thinking through how we ought to celebrate Christmas.
+
+- [Faithful Celebration: Faith and Festivals in Southeast Asia](notes/faithful-celebration/index.md) — Looking at how faith can discern and practise festival culture in Southeast Asia, holding to the truth, respecting neighbours, and living out Christ's witness in a shared culture.

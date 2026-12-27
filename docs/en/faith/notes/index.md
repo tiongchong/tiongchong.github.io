@@ -5,3 +5,5 @@ This section gathers my informal writings and reflections on the journey of fait
 ## Articles
 
 - [Christmas Reflection: Celebrating from a Reformed Perspective](christmas-reflection/index.md) — Starting from the incarnation, the principles of worship, and Christian liberty, thinking through how we ought to celebrate Christmas.
+
+- [Faithful Celebration: Faith and Festivals in Southeast Asia](faithful-celebration/index.md) — Looking at how faith can discern and practise festival culture in Southeast Asia, holding to the truth, respecting neighbours, and living out Christ's witness in a shared culture.
