@@ -13,3 +13,5 @@ Bahagian ini menghimpunkan catatan renungan harian, pembacaan Firman, dan doa be
 - [Renungan Krismas: Melihat Perayaan dari Perspektif Reformed](notes/christmas-reflection/index.md) — bermula dari inkarnasi, prinsip ibadah dan kebebasan Kristian, sambil fikir macam mana kita patut menyambut Krismas.
 
 - [Perayaan Yang Beriman: Iman dan Perayaan di Asia Tenggara](notes/faithful-celebration/index.md) — Melihat macam mana iman boleh membezakan dan mempraktikkan budaya perayaan di Asia Tenggara, sambil pegang kebenaran, hormat jiran dan hidup sebagai saksi Kristus dalam budaya yang dikongsi.
+
+- [Fikir Semula Sekolah Ahad: Rangka Perjanjian untuk Ibadah Keluarga](notes/covenant-worship/index.md) — Bermula dari teologi perjanjian Reformed, tengok balik sejarah dan penyimpangan Sekolah Ahad hari ini, persoalkan amalan mengeluarkan kanak-kanak semasa khutbah, dan lakar cara membina semula berpaksikan ibadah keluarga bersama.
